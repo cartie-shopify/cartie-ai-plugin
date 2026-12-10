@@ -2,9 +2,9 @@
   "name": "cartie",
   "displayName": "Cartie",
   "version": "1.0.0",
-  "description": "Build, publish, test and report on your Shopify cart from chat. Connects to your Cartie store with scoped, revocable access and adds skills for building carts, running A/B tests, weekly performance reports and better upsells.",
+  "description": "Build, publish, A/B test and report on your Shopify cart from chat, with scoped, revocable access to your Cartie store.",
   "author": {
-    "name": "Cartie",
+    "name": "Cartie LLC",
     "url": "https://cartie.io"
   },
   "homepage": "https://cartie.io",
