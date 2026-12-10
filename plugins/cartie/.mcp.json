@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cartie": {
+      "type": "http",
+      "url": "https://cartie.io/mcp"
+    }
+  }
+}

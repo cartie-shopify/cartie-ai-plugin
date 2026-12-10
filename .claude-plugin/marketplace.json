@@ -1,0 +1,17 @@
+{
+  "name": "cartie",
+  "description": "Cartie for AI assistants: build, publish, test and report on your Shopify cart from chat.",
+  "owner": {
+    "name": "Cartie",
+    "url": "https://cartie.io"
+  },
+  "plugins": [
+    {
+      "name": "cartie",
+      "source": "./plugins/cartie",
+      "description": "Connects your assistant to your Cartie store and teaches it how to build carts, run A/B tests, report on performance and improve upsells.",
+      "category": "ecommerce",
+      "tags": ["shopify", "cart", "ecommerce", "ab-testing", "analytics"]
+    }
+  ]
+}

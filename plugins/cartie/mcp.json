@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "cartie": {
+      "type": "streamable-http",
+      "url": "https://cartie.io/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://cartie.io/oauth/authorize",
+            "tokenUrl": "https://cartie.io/oauth/token",
+            "client": { "mode": "cimd" },
+            "baseScopes": ["carts:read", "carts:write", "carts:publish", "experiments:read", "experiments:write", "analytics:read", "settings:read", "settings:write", "templates:read", "templates:write", "media:read", "media:write", "discounts:read", "orders:read"]
+          }
+        }
+      }
+    }
+  }
+}

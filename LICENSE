@@ -1,0 +1,50 @@
+Cartie Plugin License
+
+Copyright (c) 2026 Cartie. All rights reserved.
+
+This package (the "Plugin") is the manifests, skills, documentation and assets
+that connect an AI assistant to the Cartie service. It is published so that
+merchants can install it. It is not open source.
+
+1. What you may do
+
+   You may install the Plugin, as published by Cartie and without changes, in
+   an AI assistant, and use it to work with a Cartie account you are entitled
+   to use. You may make the copies that installing and running it requires. A
+   marketplace or directory that Cartie has submitted the Plugin to may host
+   and distribute it, unchanged, for that purpose.
+
+2. What you may not do
+
+   Without Cartie's prior written permission you may not:
+
+   a. copy, publish, redistribute, sublicense, sell or rent the Plugin or any
+      part of it, other than as section 1 allows;
+   b. modify, adapt or translate the Plugin, or create works derived from it;
+   c. use the Plugin, or any part of its skills, prompts, tool descriptions,
+      workflows or documentation, to build, train, improve or operate a
+      product or service other than Cartie, including one that competes with
+      Cartie;
+   d. remove or alter any copyright, trademark or licence notice.
+
+3. Ownership
+
+   Cartie keeps all rights, title and interest in the Plugin. Nothing here
+   grants any right to the Cartie name, logo or other trademarks, or to the
+   Cartie service itself, which is governed by Cartie's Terms of Service at
+   https://cartie.io/terms-of-service.
+
+4. Termination
+
+   This licence ends automatically if you breach it. When it ends you must
+   stop using the Plugin and delete your copies of it.
+
+5. No warranty
+
+   THE PLUGIN IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. TO THE EXTENT THE LAW
+   ALLOWS, CARTIE IS NOT LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY
+   ARISING FROM THE PLUGIN OR ITS USE.
+
+Questions and permission requests: https://cartie.io/support
