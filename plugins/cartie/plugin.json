@@ -11,7 +11,14 @@
   "homepage": "https://cartie.io",
   "repository": "https://github.com/cartie-shopify/cartie-ai-plugin",
   "license": "SEE LICENSE IN LICENSE",
-  "keywords": ["shopify", "cart", "ecommerce", "upsell", "ab-testing", "analytics"],
+  "keywords": [
+    "shopify",
+    "cart",
+    "ecommerce",
+    "upsell",
+    "ab-testing",
+    "analytics"
+  ],
   "extensions": {
     "com.openai": {
       "interface": {
@@ -41,10 +48,8 @@
         ],
         "brandColor": "#4647D3",
         "brandColorDark": "#A5ADC6",
-        "composerIcon": "./assets/icon.png",
-        "composerIconDark": "./assets/icon-dark.png",
-        "logo": "./assets/icon.png",
-        "logoDark": "./assets/icon-dark.png"
+        "composerIcon": "./.claude-plugin/icon.png",
+        "logo": "./.claude-plugin/icon.png"
       },
       "onboardingSkill": "./skills/get-started/SKILL.md",
       "review": {
@@ -82,9 +87,18 @@
             }
           ],
           "negative": [
-            { "description": "Order or payment action", "prompt": "Refund order #1001 for me." },
-            { "description": "Billing change", "prompt": "Upgrade my Cartie plan to Enterprise." },
-            { "description": "Shopper personal data", "prompt": "Give me the email addresses of shoppers who abandoned their cart." }
+            {
+              "description": "Order or payment action",
+              "prompt": "Refund order #1001 for me."
+            },
+            {
+              "description": "Billing change",
+              "prompt": "Upgrade my Cartie plan to Enterprise."
+            },
+            {
+              "description": "Shopper personal data",
+              "prompt": "Give me the email addresses of shoppers who abandoned their cart."
+            }
           ]
         },
         "commerce": false,
