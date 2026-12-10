@@ -50,4 +50,4 @@ These are by design. Explain them; do not report them as bugs or send them as fe
 
 ## 4. Hand over what you cannot fix
 
-Theme settings, billing, custom code, uploads and anything about a shopper's individual order are outside these tools. Say so plainly, and point to the Cartie admin or to Cartie support at https://cartie.io/support with a summary of what you found.
+Theme settings, billing, custom code, uploads and anything about a shopper's individual order are outside these tools. Say so plainly, and point to the Cartie admin or to Cartie support (reachable from the Cartie admin) with a summary of what you found.

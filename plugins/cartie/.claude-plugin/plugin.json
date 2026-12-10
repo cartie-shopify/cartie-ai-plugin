@@ -8,7 +8,6 @@
     "url": "https://cartie.io"
   },
   "homepage": "https://cartie.io",
-  "repository": "https://github.com/cartie-shopify/cartie-ai-plugin",
   "license": "SEE LICENSE IN LICENSE",
   "keywords": [
     "shopify",
@@ -18,9 +17,5 @@
     "ab-testing",
     "analytics",
     "mcp"
-  ],
-  "documentationUrl": "https://cartie.io/docs/ai-agents",
-  "supportUrl": "https://cartie.io/support",
-  "privacyPolicyUrl": "https://cartie.io/privacy-policy",
-  "termsOfServiceUrl": "https://cartie.io/terms-of-service"
+  ]
 }
