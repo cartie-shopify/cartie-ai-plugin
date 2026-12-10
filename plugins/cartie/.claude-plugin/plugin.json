@@ -19,7 +19,6 @@
     "analytics",
     "mcp"
   ],
-  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://cartie.io/docs/ai-agents",
   "supportUrl": "https://cartie.io/support",
   "privacyPolicyUrl": "https://cartie.io/privacy-policy",

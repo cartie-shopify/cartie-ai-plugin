@@ -47,9 +47,7 @@
           "Set up an A/B test of my live cart against a new design."
         ],
         "brandColor": "#4647D3",
-        "brandColorDark": "#A5ADC6",
-        "composerIcon": "./.claude-plugin/icon.png",
-        "logo": "./.claude-plugin/icon.png"
+        "brandColorDark": "#A5ADC6"
       },
       "onboardingSkill": "./skills/get-started/SKILL.md",
       "review": {
